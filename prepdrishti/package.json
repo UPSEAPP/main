@@ -1,0 +1,12 @@
+{
+  "name": "prepdrishti",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": ["frontend", "backend"],
+  "scripts": {
+    "dev": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "pipeline": "cd backend && node agents/orchestrator.js",
+    "setup": "node scripts/setup.js"
+  }
+}
